@@ -1,497 +1,351 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arpit Chauhan</title>
-    <link rel="icon" type="image/png" href="assets/arpit_favicon.png"/>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arpit Chauhan | I build machines</title>
+  <meta name="description" content="Arpit Chauhan, robotics engineer. The robots, tools and things I have built since I was 13.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV,SHRP@200..500,0,0..100&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-ItOw4Ab4.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BrzI4VcA.css">
 </head>
-<html>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-          const line1 = document.getElementById("line1");
-          const line2 = document.getElementById("line2");
-          const line3 = document.getElementById("line3");
-          const line4 = document.getElementById("line4");
-          const scroll = document.getElementById("mouse-scroll");
-          const charDelay = 20;
-        
-          function typeText(el) {
-            return new Promise(res => {
-              const txt = el.textContent;
-              el.textContent = "";
-              let i = 0;
-              const timer = setInterval(() => {
-                el.textContent += txt[i++];
-                if (i === txt.length) {
-                  clearInterval(timer);
-                  return res();
-                }
-              }, charDelay);
-            });
-          }
-        
-          // 1) Type “Hi.”
-          typeText(line1)
-            .then(() => {
-              // remove its cursor
-              line1.classList.remove("typing");
-        
-              // 2) Reveal the two H1s
-              line2.classList.add("show");
-              setTimeout(() => line3.classList.add("show"), 250);
-        
-              // 3) After they’re in place, type the last line
-              setTimeout(() => {
-                  line4.classList.add("show");
-                  scroll.classList.add("visible");
-                  typeText(line4).then(() => {
-                  // keep a blinking cursor on the last line
-                  // 4) Finally, show the scroll icon
-                  line4.classList.add("blink");
-        
-                });
-              }, 500);  // give a small pause after both have revealed
-            });
-        });
-        </script>
-    <body>
-        <header>
-            <div class="header-div">
-                <div class="header-text">
-                    <p class="inria"><span id="line1" class="typing">Hi.</span></p>
-                    <h1 class="poppins-thin"><span id="line2" class="reveal">I’m Arpit.</span></h1>
-                    <h1 class="poppins-thin"><span id="line3" class="reveal">An Engineer.</span></h1>
-                    <p class="inria"><span id="line4" class="typing">Robots | Physical AI | Bangalore hustle.</span></p>
-                  </div>
-                  
-                <div class="header-img">
-                    <img src="assets/arpit.jpeg" alt="Profile Picture">
-                </div>
-            </div>
-            <a href="#skills">
-                <div id="mouse-scroll">
-                    <div class="mouse">
-                    <div class="mouse-in"></div>
-                    </div>
-                    <div>
-                        <span class="down-arrow-1"></span>
-                        <span class="down-arrow-2"></span>
-                        <span class="down-arrow-3"></span>
-                    </div>
-                </div>
-            </a>
-        </header>
+<body>
+  <a class="btn skip" href="#main">Skip to content</a>
 
-        <section id="skills">
-            <h2 class="poppins-thin skills">Skills & tools I often use</h2>
-            <div class="inria skills-list">
-                <span>C++</span> <span>Python</span> <span>C</span> <span>MERN</span> <span>Git</span> <span>Docker</span>
-                <span>ROS/ROS2</span> <span>NAV2</span> <span>MoveIt2</span>
-                <span>Electronics</span> <span>PCB Design</span>
-                <span>Pybind11</span> <span>OpenMP</span> <span> OpenCV</span> <span>OpenCV</span> <span>Open3D</span> <span>LeRobot</span> <span>Torch</span> <span>Numpy</span>
-                <span>Fusion 360</span> <span>Node-Red</span> <span>IoT</span> <span>Isaac Sim</span> <span>Gazebo</span> <span>Mujoco</span>
-                <span>Path Planning</span> <span>Perception</span> <span>SLAM</span> <span>Navigation</span> <span>Sensor Fusion</span>
-                <span>Robomaker</span> <span>SQS</span> <span>Greengrass</span> <span>Kafka</span>
-            </div>
-        </section>
+  <nav class="nav" aria-label="Main">
+    <a class="wordmark" href="#opening">Arpit Chauhan</a>
+    <ul>
+      <li class="wide-only"><a href="#story">Story</a></li>
+      <li class="wide-only"><a href="/Arpit_Chauhan_Resume.pdf">Resume</a></li>
+    </ul>
+    <a class="btn" href="#contact">Say hi</a>
+  </nav>
 
-        <section id="experience">
-            <h2 class="poppins-thin">Teams I've grown with</h2>
-            <div class="job">
-                <div class="job-description">
-                    <h3>Robotics Software Developer</h3>
-                    <a href="https://www.rightbot.com/" target="_blank">Rightbot Technologies | Feb 2023 - Present 
-                        <span class="material-symbols-outlined">
-                            north_east
-                        </span>
-                    </a>
-                    <ul class="inria">
-                        <li>Development of a novel perception algorithm for 6D pose and dimension calculation for cartons in an unstructured environment using a stereo camera.</li>
-                        <li>Development of Aruco/April Tag-based visual localization for UGVs.</li>
-                        <li>Development of 3D LIDAR and Stereo Camera fusion algorithm for accurate 3D segmentation & pose calculation using Faiss.</li>
-                        <li>Development of novel Stereo+LIDAR-based localization and navigation for a 3-ton robot in tight spaces.</li>
-                        <li>Development of Vision-based, target-agnostic conveyor clog detection, declogging, and efficiency tracking algorithm.</li>
-                        <li>Development of ROS2-based software stack for SLAM and teleoperation for UGVs.</li>
-                        <li>Development of velocity-constrained RPP path planning with Dubin’s curves.</li>
-                        <li>Design and development of a software stack for easy sensor fusion(EKF) tuning and testing.</li>
-                    </ul>
-                </div>
-                <div class="job-img">
-                    <img src="assets/rightbot_blur.png" alt="Rightbot Technologies">
-                </div>
-            </div>
+  <main id="main">
+    <svg id="thread" aria-hidden="true"><path class="ghost"/><path class="live"/><g class="labels"></g><circle class="head" r="5"/></svg>
 
-            <div class="job left-mobile">
-                <div class="job-img">
-                    <img src="assets/foodlabs.jpg" alt="Rightbot Technologies">
-                </div>
-                <div class="job-description left">
-                    <h3>Robotics Software Developer / Founding Member</h3>
-                    <a href="https://www.foodlabs.ai/" target="_blank">FoodLabs | Apr 2020 - Feb 2023
-                        <span class="material-symbols-outlined">
-                            north_east
-                        </span>
-                    </a>
-                    <ul class="inria">
-                        <li>Design and development of ROS2-based metaOS for special-purpose autonomous robots.</li>
-                        <li>Novel 2P-2R Robotic manipulator path planning.</li>
-                        <li>CD pipeline using AWS Robomaker.</li>
-                        <li>Interfacing Multimodal AI and sensors for continuous data collection and prediction.</li>
-                        <li>Simulation of robots in Gazebo and Isaac Sim.</li>
-                        <li>Deployment and management of robot fleets.</li>
-                        <li>MoveIt-based 2P-2R Robotic manipulator.</li>
-                        <li>UI/UX design, graphics, and video editing.</li>
-                        <li>Full-stack web development.</li>
-                    </ul>
-                </div>
-            </div>
+    <section id="opening">
+      <div class="container open-grid">
+        <div class="open-text">
+          <p class="hi rise">Hi!</p>
+          <h1 class="rise">I’m Arpit.</h1>
+          <p class="lead rise">I build machines. Smart machines.</p>
+        </div>
+        <div class="portrait rise">
+          <img src="/img/portrait.jpg" alt="Portrait of Arpit Chauhan, half in shadow" width="1100" height="1100">
+          <i class="node" data-node="start"></i>
+        </div>
+      </div>
+    </section>
 
-            <div class="job">
-                <div class="job-description">
-                    <h3>Robotics Developer Remote Intern</h3>
-                    <a href="https://www.peerrobotics.ai/" target="_blank">Peer Robotics | Dec 2020 - Apr 2021
-                        <span class="material-symbols-outlined">
-                            north_east
-                        </span>
-                    </a>
-                    <ul class="inria">
-                        <li>Development of firmware for collaborative robotics.</li>
-                        <li>Cloud deployment and management of robots.</li>
-                        <li>Implementation and documentation of ROStest with Gtest and Pytest.</li>
-                    </ul>
-                </div>
-                <div class="job-img">
-                    <img src="assets/setup.jpg" alt="Rightbot Technologies">
-                </div>
-            </div>
+    <div id="story">
 
-            <div class="job left-mobile">
-                <div class="job-img">
-                    <img src="assets/manas.jpg" alt="Project Manas">
-                </div>
-                <div class="job-description left">
-                    <h3>Sensing and Automation Head</h3>
-                    <a href="https://projectmanas.in/" target="_blank">Project Manas | MIT | Apr 2019 - Mar 2020
-                        <span class="material-symbols-outlined">
-                            north_east
-                        </span>
-                    </a>
-                    <ul class="inria">
-                        <li>Official AI robotics team of Manipal Institute of Technology.</li>
-                        <li>Team Lead for Project MANAS’ team for AUVSI SUAS 2020.</li>
-                        <li>Grand Prize winners at the Intelligent Ground Vehicle Competition.</li>
-                        <li>Work with JetsonTX1, Pixhawk, NodeMCU, Raspberry Pi, and Arduino.</li>
-                        <li>Simulation and testing of robots in Gazebo and Rviz.</li>
-                        <li>Interfacing industrial sensors and actuators with AI models using ROS.</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="job">
-                <div class="job-description">
-                    <h3>Training cum Internship</h3>
-                    <a href="https://robotechlabs.com/" target="_blank">RoboTech Labs, IIT-Delhi | June 2019
-                        <span class="material-symbols-outlined">
-                            north_east
-                        </span>
-                    </a>
-                    <ul class="inria">
-                        <li>Summer training cum internship organized at IIT Delhi.</li>
-                        <li>Topics: Cloud computing IoT, and ML.</li>
-                        <li>Project: Smart IoT mirror with Google Assistant.</li>
-                    </ul>
-                </div>
-                <div class="job-img">
-                    <img src="assets/robotechlabs.jpeg" alt="RoboTech Labs">
-                </div>
-            </div>
-        </section>
+      <section class="chapter chapter--statement">
+        <div class="container"><i class="node node--r" data-motif="circuit" data-label="a first circuit"></i>
+          <p class="year">Age 13</p>
+          <h2 class="statement">I was 13 when I built my first robot. I have not stopped since.</h2>
+        </div>
+      </section>
 
-        <section id="projects">
-            <h2 class="poppins-thin">Things I've built</h2>
-            <div class="project-cards">
-                <div class="card">
-                    <img class= "image" src="assets/projects/travis.HEIC" alt="Travis">
-                    <div class="content">
-                            <span class="title">
-                                Travis
-                            </span>
-                        <p class="desc">
-                            I modeled, simulated, built, and coded this Jetson Nano based UGV with SLAM, autonomous navigation, and ODCL using YOLOv3 for my Girlfriend's end-semester engineering project. She got an A!
-                        </p>
-                        <a class="action" href="https://github.com/carpit680/travis" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/hi5.jpg" alt="HI5 Bed Slinger">
-                    <div class="content">
-                            <span class="title">
-                                HI5 Bed Slinger
-                            </span>
-                        <p class="desc">
-                            Version 2 of my custom-built bed-slinger 3D Printer. It is constantly subjected to upgrades and tinkering making it faster, sturdier, and prettier.
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/project_tango_v2.HEIC" alt="Project Tango v2">
-                    <div class="content">
-                            <span class="title">
-                                Project Tango v2
-                            </span>
-                        <p class="desc">
-                            Version 2 of my low cost custom fabricated ROS Melodic based UGV testbeds with SLAM, autonomous navigation.
-                        </p>
-                        <a class="action" href="https://github.com/carpit680/project_tango" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/eve.JPG" alt="EVE">
-                    <div class="content">
-                            <span class="title">
-                                EVE
-                            </span>
-                        <p class="desc">
-                            Eve is our entry into the Mahindra $1 million challenge. It is the culmination of years of hard work and is packed with cutting edge technologies and techniques – made even more impressive as we were the youngest team to qualify for the finals.
-                        </p>
-                        <a class="action" href="https://gitlab.com/project-manas/ai" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/project_tango.jpg" alt="Project Tango v1">
-                    <div class="content">
-                            <span class="title">
-                                Project Tango v1
-                            </span>
-                        <p class="desc">
-                            My first ever attempt at building a turtlebot clone. It is a ROS Kinetic based UGV with SLAM and autonomous navigation(barely).
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/drone_rover.jpg" alt="AUVSI SUAS Prototype">
-                    <div class="content">
-                            <span class="title">
-                                AUVSI SUAS Prototypes
-                            </span>
-                        <p class="desc">
-                            VTOL and UGV testbeds for separately testing complete AUVSI SUAS missions for our entry to their 2019 competition.
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/solo.jpg" alt="Solo">
-                    <div class="content">
-                            <span class="title">
-                                Solo
-                            </span>
-                        <p class="desc">
-                            Never Heard of Solo? It’s the UGV that made the headlines at IGVC in less than twelve months after its predecessor Adam’s entry. Grand Prize winners and won the Lescoe Cup at IGVC, an international level robotics competition held at Oakland University, Michigan, USA.
-                        </p>
-                        <a class="action" href="https://gitlab.com/project-manas/ai/igvc_2019" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/rover2.jpg" alt="Prototype Rover 2">
-                    <div class="content">
-                            <span class="title">
-                                Prototype Rover 2
-                            </span>
-                        <p class="desc">
-                            A prototype rover built to test autonomous waypoint navigation missions using the PixHawk autopilot.
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/smart_mirror.jpg" alt="Smart Mirror">
-                    <div class="content">
-                            <span class="title">
-                                Smart Mirror
-                            </span>
-                        <p class="desc">
-                            A Smart mirror(that's just what they are called) built using a RaspberryPi running google assistant providing news, weather, music control, gallery, notifications, nest device control, and more.
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/smart_lock.jpg" alt="Smart Lock">
-                    <div class="content">
-                            <span class="title">
-                                Smart Lock
-                            </span>
-                        <p class="desc">
-                            A smart(sort of) solenoid door lock accessible via web app, Biometric, and RFID with on demand camera feed and a really loud anti-theft buzzer. 
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/vending_machine.jpg" alt="Vending Machine">
-                    <div class="content">
-                            <span class="title">
-                                Vending Machine
-                            </span>
-                        <p class="desc">
-                            A simple RaspberryPi based vending machine I built for Innovation Center at Manipal Institute of Technology to dispense Electronics and embedded components accessible to students via RFID based credit system.
-                        </p>
-                        <a class="action" href="https://github.com/carpit680/vending_machine" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/drone2.jpg" alt="Lightweight UAV">
-                    <div class="content">
-                            <span class="title">
-                                Lightweight indoor UAV prototype 
-                            </span>
-                        <p class="desc">
-                            Lightweight indoor quadrotor prototype built to test mapping algorithms for AUVSI SUAS during my time as Sensing and Automation Head at Project Manas.
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/drone3.jpg" alt="Makeshift UAV">
-                    <div class="content">
-                            <span class="title">
-                                Makeshift UAV testbed
-                            </span>
-                        <p class="desc">
-                            Makeshift autonomous drone I had to build during covid for testing obstacle avoidance and mission completion for AUVSI SUAS during my time as Sensing and Automation Head at Project Manas.
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/warehouse_interface.png" alt="Accio Warehouse Interface">
-                    <div class="content">
-                            <span class="title">
-                                Accio Warehouse Interface
-                            </span>
-                        <p class="desc">
-                            A warehouse robot web interface prototype for tracking order fullfilment and monitoring robot telemetry.
-                        </p>
-                        <a class="action" href="https://github.com/carpit680/accio-web-interface" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/grid2.jpg" alt="X8 Octocopter">
-                    <div class="content">
-                            <span class="title">
-                                X8 Octocopter
-                            </span>
-                        <p class="desc">
-                            An X8 Octocopter I designed and simulated with ROS2/Gazebo within the span of about a week for autonomously navigating through Flipkart Grid 2.0's indoor challenge track.
-                        </p>
-                    </div>
-                </div>
-                <div class="card">
-                    <img class= "image" src="assets/projects/wingit.jpg" alt="WingIt">
-                    <div class="content">
-                            <span class="title">
-                                WingIt
-                            </span>
-                        <p class="desc">
-                            An original restaurant menu web app(my first Full-stack project) prototype built before these web apps swarmed the restaurants world-wide.
-                        </p>
-                        <a class="action" href="https://github.com/gravity-robotics/wingit" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="card">
-                    <img class= "image" src="assets/projects/seraphim.png" alt="Seraphim">
-                    <div class="content">
-                            <span class="title">
-                                Seraphim
-                            </span>
-                        <p class="desc">
-                            Seraphim is a fully autonomous drone and an autonomous Unmanned Ground Vehicle system. It was our entry to the Student Unmanned Aerial Systems Competition (SUAS) organized by the Association for Unmanned Vehicle Systems International (AUVSI).
-                        </p>
-                        <a class="action" href="https://gitlab.com/project-manas/ai/auvsi-suas-2023" target="_blank">
-                            Find out more
-                            <span class="material-symbols-outlined">
-                                north_east
-                            </span>
-                        </a>
-                    </div>
-                </div>
-                
-            </div>
-        </section>
+      <section class="chapter">
+        <div class="container"><i class="node node--l" data-motif="coil" data-label="an RFID coil"></i>
+          <div class="head2">
+            <div><p class="year">2018 to 2019</p><h2>A workshop and people to build with</h2></div>
+            <p>College in Manipal. A smart lock that took second runner-up at an IEEE hackathon, a vending machine for the Innovation Center, and a mirror that talks back.</p>
+          </div>
+          <div class="row3">
+            <div><figure class="shot "><img src="/img/vending_machine.jpg" alt="Raspberry Pi vending machine with an RFID reader" loading="lazy" width="1200" height="900"><figcaption>Vending Machine, with RFID credits</figcaption></figure><ul class="builds"><li><button type="button" data-project="vending-machine">Vending Machine</button></li></ul></div>
+            <div><figure class="shot "><img src="/img/smart_lock.jpg" alt="Smart lock prototype with fingerprint and RFID" loading="lazy" width="1200" height="900"><figcaption>Smart Lock, second runner-up at an IEEE hackathon</figcaption></figure><ul class="builds"><li><button type="button" data-project="smart-lock">Smart Lock</button></li></ul></div>
+            <div><figure class="shot"><img src="/img/smart_mirror.jpg" alt="Smart mirror showing the Google Assistant" loading="lazy" width="1080" height="810"><figcaption>Smart Mirror, built at IIT Delhi</figcaption></figure><ul class="builds"><li><button type="button" data-project="smart-mirror">Smart Mirror</button></li></ul></div>
+          </div>
+        </div>
+      </section>
 
-        <section id="accomplishments">
-            <h2 class="poppins-thin">This and that</h2>
-            <ul class="inria">
-                <li>Building robots since I was 13.</li>
-                <li>A college dropout to a self-taught robotics engineer with 5+ years of industrial experience.</li>
-                <li>We won the LESCOE Cup at IGVC in Maryland and were the youngest finalists in the Mahindra Rise Prize Challenge.</li>
-                <li>My perception algorithms are currently deployed by Amazon, Home Depot, and other warehouses for truck unloading, competing with offerings from Boston Dynamics and others.</li>
-                <li>I have built 3D printers, drones, AGVs, web apps, robotic manipulators, mobile manipulators, self-driving cars, and several other robots.</li>
-                <li>Sold freshly made smoothies worth 21k INR, for three months, using a smoothie-making robot we built.</li>
-                <li>Worked on building a food-robotics startup for 3 years as a founding team member and failed.</li>
-                <li>Worked as a freelancer for 6+ months during Covid-19 lockdown.</li>
-                <li>Second runner-up in IEEE SB Manipal Hackathon with tamper-proof(not really, now I know) smart lock with a camera feed on demand, RFID, Biometric, facial, and app unlock.</li>
-            </ul>
-        </section>
-
-        <section id="contact">
-            <h2 class="poppins-thin">Say Hi?</h2>
-            <p class="inria">
-                Have a burning question about robots, AI, or the meaning of life (42, right?)?
-                Or maybe you have an exciting opportunity for me?
-                Drop me a line!
-                My inbox is open 24/7, and I promise no bots—just a real, tech-loving human.
-                Let’s geek out together!
-            </p>
-            <div class="contact">
-                <a class="poppins-thin mail" href="mailto:carpit680@gmail.com">carpit680@gmail.com</a>
+      <section class="chapter">
+        <div class="container"><i class="node node--r" data-motif="slalom" data-label="a lane course"></i>
+          <div class="under under--team">
+            <figure class="shot shot--wide"><img src="/img/manas.jpg" alt="The Project MANAS team with their vehicles" loading="lazy" width="900" height="1200"><figcaption>Project MANAS, the AI robotics team of Manipal Institute of Technology</figcaption></figure>
+            <div class="text">
+              <p class="year">2019 to 2020</p>
+              <h2>Then the robots got big enough to sit in</h2>
+              <p>Our ground vehicle Solo won the IGVC Grand Prize and the Lescoe Cup. EVE, a self-driving car, made us the youngest team in the Mahindra Rise Prize finals.</p>
+              <ul class="builds"><li><button type="button" data-project="solo">Solo</button></li><li><button type="button" data-project="eve">EVE</button></li><li><button type="button" data-project="seraphim">Seraphim and the SUAS drones</button></li></ul>
             </div>
-            <div class="contact">
-                <a class="poppins-thin" href="https://github.com/carpit680" target="_blank">GitHub</a>
-                <a class="poppins-thin" href="https://www.linkedin.com/in/arpitchauhan100" target="_blank">LinkedIn</a>
+          </div>
+          <div class="pair pair--below">
+              <figure class="shot shot--portrait"><img src="/img/eve.jpg" alt="EVE, an electric hatchback with a sensor rack" loading="lazy" width="1200" height="900"><figcaption>EVE, the self-driving car</figcaption></figure>
+              <figure class="shot shot--portrait"><img src="/img/solo.jpg" alt="Solo at the competition" loading="lazy" width="1200" height="900"><figcaption>Solo, IGVC Grand Prize winner</figcaption></figure>
             </div>
-        </section>
+        </div>
+      </section>
 
-        <a href="https://github.com/carpit680/carpit680.github.io" target="_blank">
-            <footer>
-                <p class="poppins-thin">Designed and built by Arpit Chauhan.<span class="material-symbols-outlined">
-                    north_east
-                </span></p>
-            </footer>
-        </a>
-    </body>
+      <section class="chapter">
+        <div class="container"><i class="node node--l" data-motif="raster" data-label="a printer toolpath"></i>
+          <div class="side">
+            <div class="text sticky-text">
+              <p class="year">2020 to 2021</p>
+              <h2>I left college. Lockdown became my lab</h2>
+              <p>I taught myself full-stack in a month and sold a contactless menu to 3 restaurants. Then a 3D printer from scratch, two rovers, and an octocopter designed in a week.</p>
+              <ul class="builds"><li><button type="button" data-project="hi5">HI5 Bed Slinger</button></li><li><button type="button" data-project="tango">Project Tango</button></li><li><button type="button" data-project="octocopter">X8 Octocopter</button></li><li><button type="button" data-project="wingit">WingIt</button></li></ul>
+            </div>
+            <div class="wall">
+              <figure class="shot shot--portrait w2"><img src="/img/hi5.jpg" alt="HI5 Bed Slinger, a 3D printer built from scratch" loading="lazy" width="1200" height="1260"><figcaption>HI5 Bed Slinger, a printer from scratch</figcaption></figure>
+              <figure class="shot "><img src="/img/tango_render.jpg" alt="CAD render of Project Tango" loading="lazy" width="1200" height="900"><figcaption>Project Tango, in CAD</figcaption></figure>
+              <figure class="shot "><img src="/img/project_tango_v2.jpg" alt="Project Tango v2 rover" loading="lazy" width="1200" height="900"><figcaption>Project Tango v2</figcaption></figure>
+              <figure class="shot "><img src="/img/grid2.jpg" alt="X8 octocopter in simulation" loading="lazy" width="1100" height="824"><figcaption>X8 Octocopter, in simulation</figcaption></figure>
+              <figure class="shot"><img src="/img/drone3.jpg" alt="Drone built during lockdown" loading="lazy" width="1200" height="900"><figcaption>A drone for obstacle tests</figcaption></figure>
+              <figure class="shot "><img src="/img/wingit.jpg" alt="WingIt menu on a phone" loading="lazy" width="1200" height="900"><figcaption>WingIt, sold to 3 restaurants</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="container"><i class="node node--r" data-motif="arm" data-label="slide, slide, turn, turn"></i>
+          <div class="trio">
+            <div class="text">
+              <p class="year">2020 to 2023</p>
+              <h2>Three years of robots that cook</h2>
+              <p>FoodLabs, founding team. A new kind of arm, with 2 sliding joints and 2 rotating. The company failed. I learned most of what I know there.</p>
+              <ul class="builds"><li><button type="button" data-project="arm-2p2r">2P-2R arm</button></li><li><button type="button" data-project="smoothie">Smoothie robot</button></li><li><button type="button" data-project="metaos">Robot OS for kitchens</button></li></ul>
+            </div>
+            <figure class="shot shot--portrait"><img src="/img/foodlabs.jpg" alt="The FoodLabs robot kitchen" loading="lazy" width="799" height="1200"><figcaption>The FoodLabs robot kitchen</figcaption></figure>
+            <dl class="measures">
+              <div class="ticks"><dt>of smoothies sold by a robot in 3 months</dt><dd>21k <span class="u">INR</span></dd></div>
+              <div class="ticks"><dt>joints: 2 slide, 2 turn</dt><dd>2P-2R</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter chapter--band">
+        <div class="container"><i class="node node--l" data-motif="cartons" data-label="a wall of cartons"></i>
+          <div class="head2">
+            <div><p class="year">2023 to 2026</p><h2>A robot that empties trucks</h2></div>
+            <p>Rightbot. I built how it sees and how it decides: where each carton is, how big, and which one to take next.</p>
+          </div>
+          <div class="numbers">
+            <dl class="measures measures--row">
+              <div class="ticks"><dt>the human unloading rate</dt><dd>2.5<span class="u">x</span></dd></div>
+              <div class="ticks"><dt>running in production</dt><dd>24/7</dd></div>
+              <div class="ticks"><dt>robot, placed to under a centimeter</dt><dd>4 <span class="u">tons</span></dd></div>
+            </dl>
+            <figure class="shot shot--portrait"><img src="/img/rightbot.jpg" alt="The Rightbot team" loading="lazy" width="900" height="1200"><figcaption>The Rightbot team</figcaption></figure>
+          </div>
+          <ul class="builds"><li><button type="button" data-project="unloader">Truck unloader</button></li><li><button type="button" data-project="travis">Travis</button></li><li><button type="button" data-project="arm7">7-DOF arm</button></li></ul>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="container"><i class="node node--r" data-motif="joints" data-label="an arm and its joints"></i>
+          <div class="row split-live">
+            <div class="media">
+              <div class="live" data-live="giraffe"><img src="/img/giraffe_follower.jpg" alt="The Giraffe arm" loading="lazy" width="1200" height="1200"><canvas aria-label="Live 3D model of the Giraffe arm"></canvas></div>
+              <p class="cap">The real arm, from its own model files. It comes together as you scroll, then follows your pointer.</p>
+            </div>
+            <div class="text">
+              <p class="year">2024 to 2025</p>
+              <h2>Good arms cost too much. So I made one you can print</h2>
+              <p>OpenBot and Giraffe, an open-source arm with 49 stars on GitHub. A leader arm with no motors. Teleoperation with kitchen tongs. A talk at Samsung Open Source Conference 2024.</p>
+              <ul class="builds"><li><button type="button" data-project="giraffe">Giraffe</button></li><li><button type="button" data-project="leader">Servo-less leader arm</button></li><li><button type="button" data-project="tongs">Teleop Tongs</button></li><li><button type="button" data-project="lerobot-gui">LeRobot GUI</button></li><li><button type="button" data-project="giraffe-v2">Giraffe v2</button></li><li><button type="button" data-project="saycan">say-can-open</button></li><li><button type="button" data-project="talk">Samsung conference talk</button></li></ul>
+            </div>
+          </div>
+          <div class="row3 strip">
+            <figure class="shot "><img src="/img/giraffe_leader_follower.jpg" alt="Giraffe leader and follower arms" loading="lazy" width="1200" height="900"><figcaption>Leader and follower, built</figcaption></figure>
+            <figure class="shot "><img src="/img/giraffe_parts.jpg" alt="Printed parts laid out" loading="lazy" width="1200" height="900"><figcaption>Every part, printed</figcaption></figure>
+            <figure class="shot "><img src="/img/teleop_tongs.jpg" alt="Teleop Tongs: kitchen tongs with a tracking cube on each arm" loading="lazy" width="1200" height="900"><figcaption>Teleop Tongs</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter chapter--statement">
+        <div class="container"><i class="node node--l" data-motif="comb" data-label="one becomes many"></i>
+          <div class="head2">
+            <div><p class="year">2025</p><h2>Robots learn from data. There is never enough</h2></div>
+            <div class="text">
+              <p>DataPhy, tools for finding and growing robot datasets. It began as a hackathon entry that turned one demonstration into many.</p>
+              <ul class="builds"><li><button type="button" data-project="dataphy">DataPhy</button></li><li><button type="button" data-project="multiplicata">Data Multiplicata</button></li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter">
+        <div class="container"><i class="node node--r" data-motif="arc" data-label="a move across the world"></i>
+          <div class="quiet">
+            <figure class="shot "><img src="/img/amazon-team.jpg" alt="Arpit with the robotics team at an Amazon site" loading="lazy" width="1200" height="900"><figcaption>Westborough, Massachusetts</figcaption></figure>
+            <div class="text">
+              <p class="year">2026</p>
+              <h2>Amazon acquired Rightbot</h2>
+              <p>I moved to Massachusetts and joined Amazon Robotics.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <section id="scan" aria-labelledby="scan-h">
+      <i class="node node--rail-top" data-motif="orbit" data-label="a camera orbit"></i><i class="node node--rail-end"></i>
+      <div class="sticky">
+        <canvas id="stage" aria-hidden="true"></canvas>
+        <p class="dim" aria-hidden="true"></p>
+        <div class="container"><div class="text scan-text">
+          <p class="year">2026</p>
+          <h2 id="scan-h">Film a room. Get a simulation</h2>
+          <p class="scan-intro">Scan2USD turns a video of a real room into a scene a robot can train in.</p>
+          <ol class="steps">
+            <li><div><strong>Capture</strong><span>Walk the room with a camera. The video becomes a set of frames.</span></div></li>
+            <li><div><strong>Register to scale</strong><span>Find where each frame was taken. One known length, the desk at 1.90 m, sets the true size.</span></div></li>
+            <li><div><strong>Gaussian field</strong><span>3DGRUT fits soft coloured particles. This layer is for looks only.</span></div></li>
+            <li><div><strong>Collision mesh</strong><span>A dense triangle mesh of everything that stays put.</span></div></li>
+            <li><div><strong>Rigid objects</strong><span>Things that can move are masked, rebuilt on their own, and reviewed. <b data-count>0</b> found.</span></div></li>
+            <li><div><strong>Materials</strong><span>Baked, relightable surfaces. Watch the light change from day to evening.</span></div></li>
+            <li><div><strong>USD with physics</strong><span>A layered OpenUSD scene with rigid bodies. The arm drops a cube and it falls.</span></div></li>
+          </ol>
+          <p class="small muted">My desk, rebuilt as a demo scene, with the real Giraffe arm.</p>
+          <ul class="builds"><li><button type="button" data-project="scan2usd">Scan2USD</button></li></ul>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="container"><i class="node node--r" data-motif="rail" data-label="a rail with four stops"></i>
+        <div class="head2">
+          <div><p class="year">2026</p><h2>One arm. Four printers. Nobody watching</h2></div>
+          <div class="text">
+            <p>AutoFAB. An arm on a rail clears finished prints and starts the next job. A vision-language model decides each move. I help a friend's team in my own time.</p>
+            <ul class="builds"><li><button type="button" data-project="autofab">AutoFAB</button></li></ul>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="live live--wide" data-live="autofab"><img src="/img/arm-cell.jpg" alt="The AutoFAB arm on its rail beside a printer" loading="lazy" width="900" height="1200"><canvas aria-label="Live 3D model of the AutoFAB cell"></canvas></div>
+          <figure class="shot shot--portrait"><img src="/img/arm-cell.jpg" alt="The real arm on its rail beside a printer, with a bin for finished parts" loading="lazy" width="900" height="1200"><figcaption>The real cell</figcaption></figure>
+        </div>
+        <p class="cap run-now"><b data-run-title>Run 1 of 2: opening the door</b><span data-run-stage>Loading</span><span>Door at <b data-run-clock>0°</b></span></p>
+        <p class="cap">Left, two runs recorded in AutoFAB's physics simulator and replayed faster. Nothing is animated by hand: the arm opens the door itself, then grips a part with both jaws and bins it. They are simulation, not the real arm. Run 2 starts with the door already open and uses a stand-in part. Right, the real cell.</p>
+        <div class="watch">
+          <figure class="demo-film">
+            <video controls playsinline preload="none" poster="/img/autofab-demo-poster.jpg" aria-label="AutoFAB demo film, 1 minute 40 seconds: simulated arms in a workshop, then the real arm clearing a printer">
+              <source src="/vid/autofab-demo.mp4" type="video/mp4">
+            </video>
+            <figcaption>The AutoFAB demo film, 1:40. First the same software runs eight different simulated arms in a workshop, then the real arm clears seven prints in a row with no help.</figcaption>
+          </figure>
+          <div class="text">
+            <h3>Try it yourself</h3>
+            <p>AutoFAB runs a public demo. Type a task in plain words and a simulated arm works it out, or switch to the real robot and watch it live.</p>
+            <div class="actions">
+              <a class="btn" href="https://app.autofab.net/demo">Open the live demo</a>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <div class="container"><i class="node node--l" data-motif="scribble" data-label="a quick sketch"></i>
+        <div class="head2">
+          <div><p class="year">Along the way</p><h2>Not everything I build has motors</h2></div>
+          <p>A web dashboard that tracks orders and drives a warehouse robot. A tool that turns manhwa pages into narrated video. Claude Code on an Apple Watch.</p>
+        </div>
+        <div class="row3">
+          <div><figure class="shot "><img src="/img/warehouse_interface.jpg" alt="A web dashboard for tracking orders and a warehouse robot" loading="lazy" width="1200" height="900"><figcaption>Accio, a web dashboard for a warehouse robot</figcaption></figure><ul class="builds"><li><button type="button" data-project="accio">Accio Warehouse Interface</button></li></ul></div>
+          <div><figure class="shot "><img src="/img/manhwa2vid.jpg" alt="A frame from a video made by manhwa2vid" loading="lazy" width="676" height="506"><figcaption>manhwa2vid, pages into video</figcaption></figure><ul class="builds"><li><button type="button" data-project="manhwa2vid">manhwa2vid</button></li></ul></div>
+          <div><figure class="shot"><img src="/img/claude-watch-1.jpg" alt="Wrist Bridge showing Claude Code sessions on an Apple Watch" loading="lazy" width="1334" height="1000"><figcaption>claude-watch, Claude Code on your wrist</figcaption></figure><ul class="builds"><li><button type="button" data-project="claude-watch">claude-watch</button></li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--how" aria-labelledby="how-h">
+      <div class="container"><i class="node node--r" data-motif="lanes" data-label="lanes that merge back"></i>
+        <div class="head2">
+          <div><p class="year">How I build</p><h2 id="how-h">A team of agents. Nothing ships unproven</h2></div>
+          <p>I run my work through one manager session. It splits the work into lanes: simulation, arm control, data, training and a held-out exam. Each lane is its own AI coding agent on its own branch. I set the rules and decide what counts.</p>
+        </div>
+
+        <ol class="loop" aria-label="The loop every change goes through">
+          <li><b>Me</b><span>I set the goal, the rules and what counts as done.</span></li>
+          <li><b>Manager</b><span>Splits the work into lanes and tracks each on a shared board. It never guesses a lane's status; it asks.</span></li>
+          <li><b>Lanes</b><span>One agent per lane, each on its own branch and working copy, so no lane can overwrite another.</span></li>
+          <li><b>Checks</b><span>Hooks block secret files. Targeted tests run on every change, and a review agent reads the diff.</span></li>
+          <li><b>Sim, then real arm</b><span>A change must beat the baseline on held-out robots, with nothing getting worse. The real arm runs only through its own safety layer.</span></li>
+          <li><b>Ship</b><span>Full suites on a self-hosted GPU runner. Signed, numbered releases the robot pulls, with rollback to a known-good one.</span></li>
+        </ol>
+        <p class="cap loop-back">Every report comes back as two lists: proven, with a number, a run or a video, and not yet proven. Then the loop starts again.</p>
+
+        <div class="how-grid">
+          <dl class="measures measures--row">
+            <div class="ticks"><dt>commits in one repo since August 2026</dt><dd>948</dd></div>
+            <div class="ticks"><dt>recorded arm cases, each with logs</dt><dd>1,118</dd></div>
+            <div class="ticks"><dt>of 60 runs succeeded, on 20 tasks never seen before</dt><dd>40</dd></div>
+          </dl>
+          <dl class="skills rules">
+            <div><dt>Proof, not claims</dt><dd>The manager recounts every score from the raw runs and re-runs a saved case before I see it.</dd></div>
+            <div><dt>A sealed exam</dt><dd>One lane holds the test set and nobody else may open it. The final score is taken once, on a robot and tasks no lane trained on.</dd></div>
+            <div><dt>Fair tests</dt><dd>Paired seeds before and after. A random change of the same size must not match the gain.</dd></div>
+            <div><dt>Written down</dt><dd>Numbered decision records. One scoreboard row per try. Model weights stored by hash, never committed.</dd></div>
+            <div><dt>My call</dt><dd>Nothing merges to main or reaches the robot until I say so.</dd></div>
+          </dl>
+        </div>
+
+        <div class="proof">
+          <p class="year">One run</p>
+          <p class="proof-line">21 minutes, 40 model calls. The agents planned, moved and checked the real arm, peeled the first test part off the print plate and dropped it in the bin.</p>
+          <p>My rules for it: no taught poses, no hand-added rules, never touch the bed. I decided what counted as success.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--facts" aria-label="Awards, talks and skills">
+      <div class="container facts">
+        <div class="facts-col">
+          <h2>Awards, talks and hackathons</h2>
+          <ul class="builds awards">
+            <li><button type="button" data-project="solo"><span class="yr">2019</span><span>Grand Prize and Lescoe Cup, Intelligent Ground Vehicle Competition</span></button></li>
+            <li><button type="button" data-project="smart-lock"><span class="yr">2019</span><span>Second runner-up, IEEE SB Manipal hackathon</span></button></li>
+            <li><button type="button" data-project="eve"><span class="yr">2019–20</span><span>Finals of the Mahindra Rise Prize, the youngest team there</span></button></li>
+            <li><button type="button" data-project="talk"><span class="yr">2024</span><span>Talk at Samsung Open Source Conference</span></button></li>
+            <li><button type="button" data-project="multiplicata"><span class="yr">2025</span><span>Data Multiplicata, LeRobot hackathon entry</span></button></li>
+          </ul>
+        </div>
+        <div class="facts-col">
+          <h2>Skills</h2>
+          <dl class="skills">
+            <div><dt>Manipulation</dt><dd>Motion planning, inverse kinematics, grasping, trajectory optimization, MoveIt 2</dd></div>
+            <div><dt>Perception</dt><dd>6D pose, stereo and LiDAR localization, sensor calibration, PyTorch, OpenCV, Open3D</dd></div>
+            <div><dt>Robot learning</dt><dd>LeRobot, ACT, Diffusion Policy, SmolVLA, MuJoCo, Isaac Sim, Gazebo</dd></div>
+            <div><dt>Systems</dt><dd>ROS 2, C++, Python, ZMQ, gRPC, Redis, Docker, AWS</dd></div>
+            <div><dt>Hardware</dt><dd>CAD in Fusion 360, 3D printing, ESP32, Raspberry Pi, Jetson</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <i class="node node--footer"></i>
+    <div class="container">
+      <h2>Got a robotics problem or a wild hardware idea?</h2>
+      <p class="mail"><a href="mailto:carpit680@gmail.com" data-node="end">carpit680@gmail.com</a></p>
+      <div class="footer-links">
+        <a href="https://github.com/carpit680">GitHub</a>
+        <a href="https://www.linkedin.com/in/arpitchauhan100/">LinkedIn</a>
+        <a href="/Arpit_Chauhan_Resume.pdf">Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-panel">
+      <button type="button" class="sheet-close">Close</button>
+      <div class="sheet-body"></div>
+    </div>
+  </dialog>
+
+</body>
 </html>
